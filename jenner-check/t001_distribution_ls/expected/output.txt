@@ -1,0 +1,45 @@
+   Research Question: What is the distribution of hospital and specialty care clinics for each county in California?
+
+
+  Obs  COUNTY_NAME  NUMBER_HL  NUMBER_SC
+-----  -----------  ---------  ---------
+    1  ALAMEDA              1          1
+    2  FRESNO               1          1
+    3  HUMBOLDT             1          1
+    4  LOS_ANGELES          1          2
+    5  SACRAMENTO           1          1
+    6  SAN_JOAQUIN          1          1
+    7  SHASTA               1          1
+    8  STANISLAUS           1          1
+
+Research Question: What are the top counties with the highest mean value of scale for hospitals using the TOTAL_BEDS column?
+
+
+COUNTY_NAME  TOTAL_BEDS
+-----------  ----------
+LOS_ANGELES         310
+ALAMEDA             220
+SACRAMENTO          180
+                151.875
+SAN_JOAQUIN         150
+STANISLAUS          130
+FRESNO               90
+SHASTA               75
+HUMBOLDT             60
+
+            Research Question: What is the mean value of net patient revenue for special clinics by county?
+
+                                                  The MEANS Procedure
+
+                                       Analysis Variable : NET_PATIENT_REV_TOTL
+
+                                    N
+                   COUNTY_NAME    Obs            Mean          Range         Maximum         Minimum
+                   ---------------------------------------------------------------------------------
+                   ALAMEDA          1      41000000.0            0.0      41000000.0      41000000.0
+                   FRESNO           1        900000.0            0.0        900000.0        900000.0
+                   LOS_ANGELES      2       3800000.0      6800000.0       7200000.0        400000.0
+                   SACRAMENTO       1       2100000.0            0.0       2100000.0       2100000.0
+                   SAN_JOAQUIN      1       1500000.0            0.0       1500000.0       1500000.0
+                   ---------------------------------------------------------------------------------
+

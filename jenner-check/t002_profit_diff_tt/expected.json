@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T21:38:01Z",
+  "_captured_run_id": "r_7e3de830a1ab48e2b408137e1547ca7f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote SC_data15_raw_sorted (6 rows, 5 columns).",
+    "NOTE: Wrote SC_data16_raw_sorted (6 rows, 7 columns).",
+    "NOTE: Wrote SC16_analytic_file (6 rows, 7 columns).",
+    "NOTE: Wrote SC_analytic_file_TT1 (6 rows, 4 columns).",
+    "NOTE: Wrote SC_analytic_file_TT2 (6 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

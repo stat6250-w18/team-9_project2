@@ -1,0 +1,78 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT GRO_REV_TOTL_bins defined (4 ranges).
+NOTE: FORMAT NET_PATIENT_REV_TOTL_bins defined (4 ranges).
+NOTE: DATA HL_listing_raw_sorted
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote HL_listing_raw_sorted (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SC_listing_raw_sorted
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote SC_listing_raw_sorted (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SC_data16_raw_sorted
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote SC_data16_raw_sorted (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Stream 1 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: DATA HL_SC_Analytic_file
+
+
+NOTE: Read 8 rows from HL_listing_raw_sorted.
+NOTE: Read 6 rows from SC_listing_raw_sorted.
+NOTE: Wrote HL_SC_Analytic_file (14 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset county_freq has 8 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=county_freq
+
+NOTE: Read 8 rows from county_freq.
+NOTE: Wrote county_freq_sort (8 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA SC_data_XY1
+
+NOTE: Stream 1 processed 6 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 6 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote SC_data_XY1 (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=SC_data_XY1
+
+NOTE: Read 6 rows from SC_data_XY1.
+NOTE: Wrote SC_data_XY1_temp (6 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: What are the top ten counties with the largest combined count of hospitals and specialty care facilities?.
+NOTE: PROC PRINT data=county_freq_sort
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Can net patient revenue (SC_16) be used to predict gross total revenue for special care facilities in 2016?.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: What are the top ten counties with the highest specialty care total net patient revenue in 2016?.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=SC_data_XY1_temp
+
+NOTE: PROC PRINT completed: 6 observations printed, 1 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_county_freq_xy",
+  "source_file": "STAT6250-01_w18-team-9_project2_data_analysis_by_XY.sas",
+  "source_blob_sha": "db320eba90e7decc9e3ce88f1684a6e44c6673e9",
+  "source_commit": "5bc060ebe6c07cee3dcc760359fad7c0a6dabe05",
+  "notes": "Adapted from the XY analysis script (top counties by combined hospital/clinic facility count, net-patient-revenue-vs-gross-revenue crosstab, top counties by specialty clinic net patient revenue). Replaced PROC HTTP + %include data-prep flow with inline DATALINES matching the real HL_listing/SC_listing/SC_data16 column schema (source data is CA OSHPD public facility-level listing/financial data, not individual-level). Fixed one reference bug versus the original: the original script's final PROC MEANS reads a dataset name (SC_data_analytic_file) the prep file never creates; corrected here to SC_data_XY1, the dataset the prep file actually builds with the needed columns."
+}

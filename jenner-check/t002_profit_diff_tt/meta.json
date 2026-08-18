@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_profit_diff_tt",
+  "source_file": "STAT6250-01_w18-team-9_project2_data_analysis_by_TT.sas",
+  "source_blob_sha": "c7945bb4e77f3c6f2f5e706551d92ca2e3413f0a",
+  "source_commit": "5bc060ebe6c07cee3dcc760359fad7c0a6dabe05",
+  "notes": "Adapted from the TT analysis script (clinics with 2015-2016 profit decrease, top 10 clinics by revenue increase, PROC UNIVARIATE/FREQ/CORR revenue-vs-profit analysis). Replaced PROC HTTP + %include data-prep flow with inline DATALINES matching the real SC_data15/SC_data16 column schema (source data is CA OSHPD public facility-level financial data, not individual-level)."
+}
