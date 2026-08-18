@@ -1,0 +1,55 @@
+Research Question 1: Which Specialty Care Clinics experienced a decrease (negative NET_FRM_OPER) between 2015 and 2016?
+
+
+            FAC_NAME     FAC_CITY  PROFIT_DIFFERENCES_1516
+--------------------  -----------  -----------------------
+FRESNO_FAMILY_CLINIC  FRESNO                        -12000
+LA_WESTSIDE_CLINIC    LOS_ANGELES                   -15000
+LA_SURGERY_CENTER     TORRANCE                      -35000
+BAY_AREA_DIALYSIS     OAKLAND                      -150000
+
+Research Question 2: What are the top ten Specialty Care clinics that experienced the biggest increase in GRO_REV_TOTL between 2015 and 2016?
+
+
+                  FAC_NAME     FAC_CITY  Gross_Patient_Revenue_Diff_1516
+--------------------------  -----------  -------------------------------
+BAY_AREA_DIALYSIS           OAKLAND                              4000000
+LA_WESTSIDE_CLINIC          LOS_ANGELES                           800000
+SACRAMENTO_DIALYSIS_CENTER  SACRAMENTO                            400000
+STOCKTON_DIALYSIS           STOCKTON                              200000
+FRESNO_FAMILY_CLINIC        FRESNO                                 50000
+LA_SURGERY_CENTER           TORRANCE                              -50000
+
+                                               Patient Revenue vs. Profit
+
+                                                   The FREQ Procedure
+
+Table of Gross Patient Revenue - REVENUE by Net From Operation - PROFIT
+
+Frequency
+
+Gross Patient Revenue - REVENUE |Q1 NET_FRM_OPER |Q2 NET_FRM_OPER |Q4 NET_FRM_OPER |           Total
+--------------------------------+----------------+----------------+----------------+----------------
+Q1 GRO_REV_TOTL                 |              3 |              1 |              0 |               4
+--------------------------------+----------------+----------------+----------------+----------------
+Q2 GRO_REV_TOTL                 |              0 |              1 |              0 |               1
+--------------------------------+----------------+----------------+----------------+----------------
+Q3 GRO_REV_TOTL                 |              0 |              0 |              1 |               1
+--------------------------------+----------------+----------------+----------------+----------------
+Total                           |              3 |              2 |              1 |               6
+
+                                               Patient Revenue vs. Profit
+
+                    The CORR Procedure
+                         1 Variables:    GRO_REV_TOTL
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+GRO_REV_TOTL         6  14700000.00000  23725260.79941  88200000.00000  900000.00000  62000000.00000
+NET_FRM_OPER         6    409666.66667    570172.48852   2458000.00000  -20000.00000   1450000.00000
+   Pearson Correlation Coefficients, N = 6
+          Prob > |r| under H0: Rho=0
+            GRO_REV_TOTL
+--------  --------
+NET_FRM_OPER   0.96919
+            0.0014

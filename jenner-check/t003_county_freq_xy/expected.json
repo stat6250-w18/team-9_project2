@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T21:38:01Z",
+  "_captured_run_id": "r_a1e17a9b76274a89bca410f8557b4590",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote HL_listing_raw_sorted (8 rows, 4 columns).",
+    "NOTE: Wrote SC_listing_raw_sorted (6 rows, 4 columns).",
+    "NOTE: Wrote SC_data16_raw_sorted (6 rows, 3 columns).",
+    "NOTE: Wrote HL_SC_Analytic_file (14 rows, 6 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

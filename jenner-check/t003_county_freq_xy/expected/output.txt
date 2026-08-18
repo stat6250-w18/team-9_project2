@@ -1,0 +1,51 @@
+Research Question: What are the top ten counties with the largest combined count of hospitals and specialty care facilities?
+
+
+  Obs  COUNTY_NAME  COUNT   PERCENT
+-----  -----------  -----  --------
+    1  LOS_ANGELES      3   21.4286
+    2  ALAMEDA          2   14.2857
+    3  FRESNO           2   14.2857
+    4  SACRAMENTO       2   14.2857
+    5  SAN_JOAQUIN      2   14.2857
+    6  HUMBOLDT         1    7.1429
+    7  SHASTA           1    7.1429
+    8  STANISLAUS       1    7.1429
+
+Research Question: Can net patient revenue (SC_16) be used to predict gross total revenue for special care facilities in 2016?
+
+                                                   The FREQ Procedure
+
+Table of NET_PATIENT_REV_TOTL by GRO_REV_TOTL
+
+Frequency
+
+NET_PATIENT_REV_TOTL |Q1 GRO_REV_TOTL |Q2 GRO_REV_TOTL |Q3 GRO_REV_TOTL |           Total
+---------------------+----------------+----------------+----------------+----------------
+Q1 Patient           |              4 |              0 |              0 |               4
+---------------------+----------------+----------------+----------------+----------------
+Q4 Patient           |              0 |              1 |              1 |               2
+---------------------+----------------+----------------+----------------+----------------
+Total                |              4 |              1 |              1 |               6
+
+  Research Question: What are the top ten counties with the highest specialty care total net patient revenue in 2016?
+
+                                                  The MEANS Procedure
+
+ Variable                    N                Mean              Std Dev            Minimum              Maximum
+ --------------------------------------------------------------------------------------------------------------
+ NET_PATIENT_REV_TOTL        6     8850000.0000000     15940733.9856106     400000.0000000     41000000.0000000
+ --------------------------------------------------------------------------------------------------------------
+
+  Research Question: What are the top ten counties with the highest specialty care total net patient revenue in 2016?
+
+
+COUNTY_NAME  NET_PATIENT_REV_TOTL
+-----------  --------------------
+ALAMEDA                  41000000
+LOS_ANGELES               7200000
+SACRAMENTO                2100000
+SAN_JOAQUIN               1500000
+FRESNO                     900000
+LOS_ANGELES                400000
+
